@@ -9,7 +9,7 @@ This repository hosts signed release artifacts for Windows and macOS. The app's 
 Get the latest version from the **[Releases](https://github.com/PMTLabs/rephlo-reflow/releases/latest)** page, or directly:
 
 - **Windows:** [Rephlo-win-Setup.exe](https://github.com/PMTLabs/rephlo-reflow/releases/latest/download/Rephlo-win-Setup.exe)
-- **macOS:** [com.rephlo.app-osx-Setup.pkg](https://github.com/PMTLabs/rephlo-reflow/releases/latest/download/com.rephlo.app-osx-Setup.pkg)
+- **macOS:** [rephlo-osx-Setup.pkg](https://github.com/PMTLabs/rephlo-reflow/releases/latest/download/rephlo-osx-Setup.pkg)
 
 Or visit **[rephlo.app/download](https://rephlo.app/download)**.
 
